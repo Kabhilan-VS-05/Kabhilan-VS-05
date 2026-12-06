@@ -48,9 +48,9 @@ All certificates: <a href="https://github.com/Kabhilan-VS-05/certificates">certi
 <div align="center">
 
 <table>
-<tr><td><a href="https://github.com/Kabhilan-VS-05/a1-water-tech"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kabhilan-VS-05&repo=a1-water-tech&theme=tokyonight&hide_border=true" alt="a1-water-tech"/></a></td><td><a href="https://github.com/Kabhilan-VS-05/API-Monitoring"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kabhilan-VS-05&repo=API-Monitoring&theme=tokyonight&hide_border=true" alt="API-Monitoring"/></a></td></tr>
-<tr><td><a href="https://github.com/Kabhilan-VS-05/FindinFront"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kabhilan-VS-05&repo=FindinFront&theme=tokyonight&hide_border=true" alt="FindinFront"/></a></td><td><a href="https://github.com/Kabhilan-VS-05/Prompt-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kabhilan-VS-05&repo=Prompt-Agent&theme=tokyonight&hide_border=true" alt="Prompt-Agent"/></a></td></tr>
-<tr><td><a href="https://github.com/Kabhilan-VS-05/GlobeTrotter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kabhilan-VS-05&repo=GlobeTrotter&theme=tokyonight&hide_border=true" alt="GlobeTrotter"/></a></td><td><a href="https://github.com/Kabhilan-VS-05/DirectFarm"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kabhilan-VS-05&repo=DirectFarm&theme=tokyonight&hide_border=true" alt="DirectFarm"/></a></td></tr>
+<tr><td><a href="https://github.com/Kabhilan-VS-05/a1-water-tech"><img src="assets/repo-a1-water-tech.svg" width="420" alt="a1-water-tech"/></a></td><td><a href="https://github.com/Kabhilan-VS-05/API-Monitoring"><img src="assets/repo-api-monitoring.svg" width="420" alt="API-Monitoring"/></a></td></tr>
+<tr><td><a href="https://github.com/Kabhilan-VS-05/FindinFront"><img src="assets/repo-findinfront.svg" width="420" alt="FindinFront"/></a></td><td><a href="https://github.com/Kabhilan-VS-05/Prompt-Agent"><img src="assets/repo-prompt-agent.svg" width="420" alt="Prompt-Agent"/></a></td></tr>
+<tr><td><a href="https://github.com/Kabhilan-VS-05/GlobeTrotter"><img src="assets/repo-globetrotter.svg" width="420" alt="GlobeTrotter"/></a></td><td><a href="https://github.com/Kabhilan-VS-05/DirectFarm"><img src="assets/repo-directfarm.svg" width="420" alt="DirectFarm"/></a></td></tr>
 </table>
 
 </div>
@@ -139,8 +139,8 @@ Stack: Python, Flask, REST APIs, MySQL.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kabhilan-VS-05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kabhilan-VS-05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages"/>
+<img src="assets/stats.svg" alt="GitHub at a glance"/>
+<img src="assets/languages.svg" alt="Most used languages"/>
 
 <img src="https://raw.githubusercontent.com/Kabhilan-VS-05/Kabhilan-VS-05/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
 
